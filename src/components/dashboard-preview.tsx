@@ -9,7 +9,7 @@ const kpis = [
 ];
 
 export function DashboardPreview() {
-  return <div className="dashboard-shell" aria-label="Illustrative Accurest ERP dashboard preview">
+  return <div className="dashboard-shell" aria-label="Illustrative Accurest business management dashboard preview">
     <aside className="dash-side"><div className="dash-logo">A</div>{["Overview", "Sales", "Purchase", "Inventory", "Finance", "People", "Reports"].map((x, i) => <div className={`dash-nav ${i === 0 ? "active" : ""}`} key={x}><span />{x}</div>)}</aside>
     <div className="dash-main">
       <header className="dash-top"><div className="dash-search"><Search size={13}/> Search business data</div><div className="dash-tools"><Bell size={15}/><div className="avatar">RK</div><span>Riya Kapoor</span><ChevronDown size={13}/></div></header>

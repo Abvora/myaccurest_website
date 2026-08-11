@@ -3,7 +3,7 @@ export const brand = {
   shortName: "A",
   tagline: "Manage your business from one place.",
   description:
-    "A connected ERP platform for sales, purchase, inventory, billing, finance, people and business reporting.",
+    "Business management software for sales, purchase, inventory, billing, accounts, employees and business reports.",
   siteUrl: "https://myaccurest.com",
   contactPerson: "Hamendra Patel",
   contactPhone: "+91 99046 72828",

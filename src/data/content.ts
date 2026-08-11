@@ -53,14 +53,14 @@ export const securityItems = [
 ];
 
 export const faqs = [
-  ["What is ERP?", "ERP connects core business processes and information in one system, reducing duplicate work and disconnected records."],
+  ["What is business management software?", "It keeps sales, purchase, stock, billing, payments, employees and reports together so you do not repeat the same work in different places."],
   ["Which businesses can use Accurest?", "Accurest is positioned for growing manufacturing, trading, distribution, retail, wholesale and service businesses."],
   ["Does it support GST?", "Yes. GST-aware billing and reporting are available and can be configured for a company's operating needs."],
   ["Can multiple companies be managed?", "Yes. Company data can be kept separate, with module access controlled for each company."],
   ["Can roles and permissions be configured?", "Yes. Administrators can control the modules and actions available to different users."],
   ["Does it support inventory and accounting?", "Inventory, stock, payments and key financial reports work as connected parts of the platform."],
   ["Does it support HR and payroll?", "Employee records, attendance, leave and payroll workflows are included in the platform offering."],
-  ["Can the ERP be customized?", "Requirements can be reviewed during discovery so the right configuration and implementation scope can be proposed."],
+  ["Can Accurest be configured for my business?", "Your requirements can be reviewed during the demo so the right modules and setup can be discussed."],
   ["How can we request a demo?", "Use any Book a Demo button and share your business requirements. Our team can then arrange a product walkthrough."],
 ];
 
