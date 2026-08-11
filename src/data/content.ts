@@ -5,25 +5,24 @@ import {
 } from "lucide-react";
 
 export const navGroups = {
-  solutions: ["Small & Medium Business", "Manufacturing", "Distribution", "Retail", "Services", "Multi-Branch Business"],
-  modules: ["Sales", "Purchase", "Inventory", "GST & Billing", "Accounting", "HR & Payroll", "CRM", "Production", "Reports"],
+  solutions: ["Manufacturing", "Trading", "Distribution", "Retail", "Services", "Multi-Company Business"],
+  modules: ["Sales & Quotations", "Purchase Orders", "Stock", "GST & Billing", "Accounts & Payments", "HR & Payroll", "Business Reports"],
 };
 
 export const platformGroups = {
-  Business: ["CRM", "Sales", "Quotations", "Customers"],
-  Operations: ["Inventory", "Purchase", "Production", "Stock"],
+  Business: ["Customers", "Sales", "Quotations", "Invoices"],
+  Operations: ["Products", "Purchase Orders", "Vendors", "Stock"],
   Finance: ["GST & Billing", "Accounting", "Payments", "Receivables"],
   People: ["Employees", "Attendance", "Leave", "Payroll"],
-  Analytics: ["Reports", "Dashboards", "Cash flow", "Business analytics"],
+  Analytics: ["Sales reports", "Purchase reports", "Stock reports", "Financial reports"],
 };
 
 export const moduleStories = [
-  { key: "sales", eyebrow: "Sales", title: "Move from enquiry to payment without losing context.", text: "Create quotations and invoices, follow customer activity, and keep payment status visible to the right people.", points: ["Quotations and invoices", "Customer history", "Payment visibility"], icon: ShoppingCart },
-  { key: "inventory", eyebrow: "Inventory", title: "Know what is available, moving and running low.", text: "Give teams a shared view of products and stock movement so everyday decisions begin with dependable information.", points: ["Stock levels", "Low-stock signals", "Product movement"], icon: Boxes },
-  { key: "purchase", eyebrow: "Purchase", title: "Bring vendors, orders and payables into one process.", text: "Standardize purchasing from supplier selection through purchase orders and payment tracking.", points: ["Vendor management", "Purchase orders", "Payable status"], icon: Truck },
-  { key: "finance", eyebrow: "GST & finance", title: "Keep billing and business reporting connected.", text: "Prepare GST-aware documents, manage incoming and outgoing payments, and understand the numbers behind daily operations.", points: ["GST-ready billing", "Receivables and payables", "Financial reports"], icon: ReceiptIndianRupee },
-  { key: "people", eyebrow: "HR & payroll", title: "Run people operations with clarity.", text: "Organize employee records, attendance, leave and payroll workflows in the same business system.", points: ["Employee records", "Attendance and leave", "Payroll workflows"], icon: UsersRound },
-  { key: "production", eyebrow: "Production", title: "Connect materials and work to the wider business.", text: "Plan production activity with visibility into material requirements, progress and the operational picture around it.", points: ["Production planning", "Material visibility", "Work progress"], icon: Factory },
+  { key: "sales", eyebrow: "Sales", title: "Create quotations and bills without confusion.", text: "Keep customer details, quotations, invoices and payment status together. Your team can quickly see what was sold and what payment is still pending.", points: ["Customer details", "Quotations and invoices", "Payment status"], icon: ShoppingCart },
+  { key: "inventory", eyebrow: "Stock", title: "Always know how much stock you have.", text: "See what came in, what was sold, what is left and which products are running low—all from one clear screen.", points: ["Current stock", "Stock movement", "Low-stock alerts"], icon: Boxes },
+  { key: "purchase", eyebrow: "Purchase", title: "Keep track of what you buy and from whom.", text: "Store supplier details, create purchase orders and check pending payments without searching through different files.", points: ["Vendor details", "Purchase orders", "Pending payments"], icon: Truck },
+  { key: "finance", eyebrow: "GST, billing & accounts", title: "Create bills and understand your money clearly.", text: "Prepare GST bills, record money coming in and going out, and check profit, balance and transaction reports.", points: ["GST invoices", "Payments in and out", "Financial reports"], icon: ReceiptIndianRupee },
+  { key: "people", eyebrow: "HR & payroll", title: "Manage employees without paper registers.", text: "Keep employee details, attendance, leave, salary advances and payroll work in the same system.", points: ["Employees", "Attendance and leave", "Payroll"], icon: UsersRound },
 ];
 
 export const roles = [
@@ -36,41 +35,33 @@ export const roles = [
 ];
 
 export const industries = [
-  { name: "Manufacturing", text: "Coordinate materials, stock, purchasing, sales and production visibility.", icon: Factory },
+  { name: "Manufacturing", text: "Keep products, materials, stock, purchases, sales and payments in one place.", icon: Factory },
   { name: "Trading", text: "Connect buying, selling, inventory and payments in one operating view.", icon: ChartNoAxesCombined },
   { name: "Distribution", text: "Keep fast-moving products, vendors and customer orders easier to control.", icon: Truck },
   { name: "Retail & wholesale", text: "Bring products, billing, stock and reporting together across daily operations.", icon: Store },
   { name: "Services", text: "Manage customers, billing, teams and financial visibility from a shared platform.", icon: Headphones },
-  { name: "Multi-branch", text: "Give each team appropriate access while management retains a connected view.", icon: Building2 },
+  { name: "Multi-company", text: "Keep each company's information separate and control which modules its users can access.", icon: Building2 },
 ];
 
 export const securityItems = [
   { title: "Role-based access", icon: Fingerprint },
   { title: "Approval workflows", icon: ClipboardCheck },
   { title: "Multi-company ready", icon: Building2 },
-  { title: "Activity visibility", icon: FileText },
+  { title: "Transaction visibility", icon: FileText },
   { title: "Controlled access", icon: ShieldCheck },
-  { title: "Business continuity", icon: PackageCheck },
+  { title: "Company-level settings", icon: PackageCheck },
 ];
 
 export const faqs = [
   ["What is ERP?", "ERP connects core business processes and information in one system, reducing duplicate work and disconnected records."],
   ["Which businesses can use Accurest?", "Accurest is positioned for growing manufacturing, trading, distribution, retail, wholesale and service businesses."],
   ["Does it support GST?", "Yes. GST-aware billing and reporting are available and can be configured for a company's operating needs."],
-  ["Can multiple branches be managed?", "The platform is designed for multi-company and multi-branch operations with controlled access."],
+  ["Can multiple companies be managed?", "Yes. Company data can be kept separate, with module access controlled for each company."],
   ["Can roles and permissions be configured?", "Yes. Administrators can control the modules and actions available to different users."],
   ["Does it support inventory and accounting?", "Inventory, stock, payments and key financial reports work as connected parts of the platform."],
   ["Does it support HR and payroll?", "Employee records, attendance, leave and payroll workflows are included in the platform offering."],
   ["Can the ERP be customized?", "Requirements can be reviewed during discovery so the right configuration and implementation scope can be proposed."],
   ["How can we request a demo?", "Use any Book a Demo button and share your business requirements. Our team can then arrange a product walkthrough."],
 ];
-
-export const footerLinks = {
-  Product: ["Features", "Modules", "Pricing"],
-  Solutions: ["Manufacturing", "Retail", "Distribution", "Services"],
-  Company: ["About", "Contact", "Careers"],
-  Resources: ["Guides", "Documentation", "FAQs"],
-  Legal: ["Privacy", "Terms"],
-};
 
 export const iconMap = { BadgeIndianRupee };

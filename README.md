@@ -11,7 +11,7 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-## Production
+## Production build
 
 ```bash
 npm ci
@@ -21,6 +21,6 @@ npm start
 
 ## Safe configuration
 
-Public brand copy, website URL, login path and contact address live in `src/config/brand.ts`.
+Public brand copy, website URL and contact details live in `src/config/brand.ts`.
 
-Do not add backend environment files, database credentials, encryption keys, tenant records, private API URLs, customer data or operational limits to this repository. The customer-login page only creates a public company workspace URL from a validated workspace slug.
+Do not add backend environment files, database credentials, encryption keys, tenant records, private API URLs, customer data or operational limits to this repository. This is a marketing-only website and intentionally has no login functionality.

@@ -7,10 +7,10 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", displa
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
-  title: { default: `${brand.name} — Connected ERP for growing businesses`, template: `%s | ${brand.name}` },
-  description: brand.description,
+  title: { default: "Accurest ERP | Simple ERP Software for Growing Businesses", template: `%s | ${brand.name}` },
+  description: "Manage sales, purchase, inventory, GST billing, accounts, HR and business reports with Accurest ERP.",
   applicationName: brand.name,
-  openGraph: { title: `${brand.name} — One system. Complete control.`, description: brand.description, url: brand.siteUrl, siteName: brand.name, type: "website" },
+  openGraph: { title: "Accurest ERP | Simple ERP Software for Growing Businesses", description: "Manage sales, purchase, inventory, GST billing, accounts, HR and business reports with Accurest ERP.", url: brand.siteUrl, siteName: brand.name, type: "website" },
   robots: { index: true, follow: true },
 };
 
